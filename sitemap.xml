@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://aliudsolutions01.github.io/aliud-solutions/</loc>
-  </url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/temperature-rh-mapping.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/hvac-validation.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/thermal-validation.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/equipment-qualification.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/autoclave-sterilizer-validation.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://aliudsolutions01.github.io/aliud-solutions/facility-temperature-mapping.html</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>
