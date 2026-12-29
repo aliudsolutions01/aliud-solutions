@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aliudsolutions01.github.io/aliud-solutions/sitemap.xml
