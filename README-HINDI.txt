@@ -1,20 +1,24 @@
-ALIUD SOLUTIONS – MULTI-PAGE SEO WEBSITE
+ALIUD SOLUTIONS - UPDATED MULTI-PAGE WEBSITE
 
-UPLOAD THESE FILES TO THE ROOT OF THE EXISTING GitHub repository: aliudsolutions01/aliud-solutions
-
-Files included:
-- index.html (homepage)
-- style.css
-- robots.txt
-- sitemap.xml
-- six service pages (*.html)
+Is ZIP mein logo visibility aur stronger full-site colour theme ke updates hain.
 
 IMPORTANT:
-1. Upload all included files to the repository root (same level as the current index.html).
-2. Choose to replace existing index.html, style.css, robots.txt and sitemap.xml when GitHub asks.
-3. Do NOT delete or replace google4ef7f0dd173c426f.html or any other Google verification HTML file.
-4. Keep existing aliud-logo.webp and script.js; this site package does not require replacing them.
-5. After committing, wait for GitHub Pages deployment, then check the homepage and each service page.
-6. Submit https://aliudsolutions01.github.io/aliud-solutions/sitemap.xml in Google Search Console.
+1. GitHub Repository mein pehle se maujood aliud-logo.webp file ko delete ya overwrite na karein.
+2. Is ZIP ke sabhi HTML pages aur style.css ko repository ke main folder mein upload/replace karein.
+3. index.html, style.css aur sabhi 6 service HTML pages replace honge.
+4. sitemap.xml aur robots.txt ko is package se replace karein.
+5. Google verification HTML file ko bilkul na delete karein.
+6. script.js agar repository mein pehle se hai to use rehne dein.
 
-Business contact details are included as supplied. Please verify the office address spelling before publishing if any correction is needed.
+Logo sabhi pages par aliud-logo.webp naam se load hoga. Isliye GitHub mein exact filename aliud-logo.webp root folder mein hona zaroori hai.
+
+Pages:
+- index.html
+- temperature-rh-mapping.html
+- hvac-validation.html
+- thermal-validation.html
+- equipment-qualification.html
+- autoclave-sterilizer-validation.html
+- facility-temperature-mapping.html
+
+CSS theme: deep navy, royal blue, teal, cyan, white and warm accent colours.
